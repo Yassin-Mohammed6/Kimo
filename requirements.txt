@@ -1,0 +1,9 @@
+SpeechRecognition
+pyaudio
+edge-tts
+faster-whisper
+PySide6
+pyobjc-framework-Cocoa; sys_platform == "darwin"
+python-docx
+python-pptx
+Pillow

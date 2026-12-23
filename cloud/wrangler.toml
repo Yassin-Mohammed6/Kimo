@@ -1,0 +1,16 @@
+# Kimo Cloud on Cloudflare Workers.
+# Deploy:  npx wrangler deploy
+# Add key: npx wrangler secret put GEMINI_API_KEY
+name = "kimo-brain"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Each person can ask 20 times a minute, so nobody uses up everyone's free limit.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 20, period = 60 }
+
+# Free AI pictures (Workers AI)
+[ai]
+binding = "AI"
