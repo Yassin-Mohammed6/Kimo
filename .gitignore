@@ -1,0 +1,10 @@
+# Never upload these to GitHub
+kimo_secrets.json
+kimo_settings.json
+venv/
+voice_cache/
+__pycache__/
+*.mp3
+.DS_Store
+Kimo.app/
+kimo.log
