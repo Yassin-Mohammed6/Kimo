@@ -8,7 +8,7 @@ Made by **Yasin**.
 
 ## What Kimo can do
 
-- **Answer anything** with Gemini AI: "Hey Kimo, why is the sky blue?"
+- **Answer anything** with AI (Groq for quick answers, Gemini for writing): "Hey Kimo, why is the sky blue?"
 - **Keep chatting:** after he answers, just keep talking. No need to say "Hey Kimo" again.
 - **Control your computer:** open apps and websites, search Google or YouTube,
   play / pause music, change the volume, take screenshots, lock your Mac.
@@ -21,9 +21,9 @@ Made by **Yasin**.
 - **Ideas:** "Hey Kimo, give me ideas for my science project".
 - **Useful stuff:** time, date, weather, battery, timers, maths, jokes.
 - **Your name:** tell him your name in Settings and he'll say "Yeah Yasin?" instead of "bro".
-- **6 voices:** British and American, boys and girls.
-- **Three looks:** grows out of the notch on Macs that have one, a floating island
-  on Macs that don't, and a card above the taskbar on Windows.
+- **8 voices:** British and American, boys and girls.
+- **Two looks on Mac:** grows out of the notch on Macs that have one, and a floating island
+  on Macs that don't. (A Windows look is ready too, for the Windows version.)
 
 ## Install (Mac)
 
@@ -59,7 +59,7 @@ reliable), get your **own free Gemini API key** from Google. It takes a minute:
 2. Click **Create API key** and copy it.
 3. Open Kimo's **Settings** (menu bar icon) and paste it in the **Gemini API key** box.
 
-Your key is saved only on your computer, and never uploaded anywhere.
+Your key is saved only on your computer, and is only ever sent to Google.
 **Never share your key or put it on GitHub.**
 
 Prefer offline? Install [Ollama](https://ollama.com), run `ollama pull qwen2.5`,
@@ -71,7 +71,7 @@ and choose **Ollama only** in Settings.
 | --- | --- |
 | `kimo.py` | The brain: works out what you asked and does it |
 | `voice.py` | His mouth (edge-tts) and ears (faster-whisper) |
-| `brain.py` | His AI brain: Gemini or Ollama |
+| `brain.py` | His AI brain: Groq, Gemini or Ollama |
 | `hud.py` | The Jarvis-style Dynamic Island |
 | `settings_window.py` | Settings and the menu bar icon |
 | `messaging.py`, `message_card.py` | Writing and sending messages (you press Send) |
